@@ -35,7 +35,7 @@ When I'm not coding, I'm behind a camera — photography taught me to notice det
 <!--ACTIVITY:START-->
 - 🌱 Quiet week — probably studying or building offline
 
-<sub>Last updated: 27 Dec 2026, 09:16 UTC</sub>
+<sub>Last updated: 28 Dec 2026, 10:11 UTC</sub>
 <!--ACTIVITY:END-->
 
 ---
